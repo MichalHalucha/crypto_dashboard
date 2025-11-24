@@ -1,0 +1,13 @@
+# Node / Vite
+node_modules/
+dist/
+.vite/
+
+# IDE / system
+.idea/
+.vscode/
+.DS_Store
+
+# Sekrety
+.env
+*.env.local

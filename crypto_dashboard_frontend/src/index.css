@@ -1,0 +1,141 @@
+/* Ogólny reset i czcionki */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f4f7fa;
+  color: #333;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 2rem;
+}
+
+.dashboard-title {
+  text-align: center;
+  font-size: 2.2rem;
+  font-weight: bold;
+  color: #1f2937;
+  margin-bottom: 0.5rem;
+}
+
+.executed-at {
+  text-align: center;
+  font-size: 1rem;
+  color: #6b7280;
+  margin-bottom: 2rem;
+}
+
+.dashboard-grid {
+  display: grid;
+  gap: 2rem;
+}
+
+/* Sekcje */
+section {
+  background-color: #ffffff;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease;
+}
+
+section:hover {
+  transform: scale(1.01);
+}
+
+h2 {
+  margin-top: 0;
+  font-size: 1.25rem;
+  color: #111827;
+  margin-bottom: 1rem;
+}
+
+ul {
+  padding-left: 1.2rem;
+  margin: 0;
+}
+
+li {
+  margin-bottom: 0.5rem;
+}
+
+.loading,
+.error {
+  font-size: 1.2rem;
+  text-align: center;
+  padding: 2rem;
+}
+
+/* 🔧 Navbar */
+.navbar {
+  background-color: #1f2937;
+  color: #fff;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  border-radius: 0 0 12px 12px;
+}
+
+.logo {
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.nav-links a {
+  color: #d1d5db;
+  margin-left: 1.5rem;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.nav-links a:hover {
+  color: #fff;
+}
+
+/* ✅ Kolorowe etykiety */
+.label {
+  display: inline-block;
+  padding: 2px 6px;
+  margin-left: 6px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.label-buy {
+  background-color: #d4f4d2;
+  color: #2e7d32;
+}
+
+.label-sell {
+  background-color: #f8d7da;
+  color: #c62828;
+}
+
+.label-strong {
+  background-color: #e1d5f6;
+  color: #6a1b9a;
+}
+
+.label-neutral {
+  background-color: #e0e0e0;
+  color: #424242;
+}
+
+/* ✅ Nowy układ dwóch kolumn dla wybranych sekcji */
+.double-column-group {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+@media (max-width: 768px) {
+  .double-column-group {
+    grid-template-columns: 1fr;
+  }
+}

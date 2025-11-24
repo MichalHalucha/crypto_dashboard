@@ -1,0 +1,24 @@
+# --- Python / venv ---
+.venv/
+venv/
+env/
+PulseAI/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# --- Wyniki analizy ---
+app/results/*.json
+!app/results/.gitkeep
+
+# --- IDE / system ---
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# --- Sekrety / config ---
+.zshrcapi
+.env
+*.env

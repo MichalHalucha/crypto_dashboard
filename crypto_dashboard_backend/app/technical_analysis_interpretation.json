@@ -1,0 +1,54 @@
+{
+  "score": {
+    "description": "Łączny scoring 0–4 – im wyższy, tym więcej wskaźników sugeruje wzrost.",
+    "values": {
+      "4": "Wszystkie wskaźniki sugerują silny trend wzrostowy.",
+      "3": "Większość wskaźników potwierdza potencjał wzrostu.",
+      "2": "Sygnały są mieszane – obserwuj uważnie.",
+      "1": "Mało wskaźników wspiera wzrost – ryzyko wysokie.",
+      "0": "Brak wsparcia wzrostowego lub dominują sygnały sprzedaży."
+    }
+  },
+  "rsi": {
+    "name": "RSI (Relative Strength Index)",
+    "description": "Mierzy siłę ostatnich ruchów cenowych.",
+    "signals": {
+      "buy": "Potencjalny moment wejścia (rynek wyprzedany, RSI < 30).",
+      "sell": "Ryzyko korekty (rynek przegrzany, RSI > 70).",
+      "neutral": "Brak wyraźnego sygnału (RSI między 30 a 70)."
+    }
+  },
+  "macd": {
+    "name": "MACD (Moving Average Convergence Divergence)",
+    "description": "Wskaźnik wykrywający potencjalne punkty zwrotne trendu.",
+    "signals": {
+      "buy": "Nowy impuls wzrostowy – MACD > sygnał.",
+      "sell": "Możliwa korekta / spadek – MACD < sygnał."
+    }
+  },
+  "sma": {
+    "name": "SMA (Simple Moving Average)",
+    "description": "Porównuje krótką i długą średnią kroczącą (SMA 5 i SMA 20).",
+    "signals": {
+      "buy": "Krótkoterminowy trend wzrostowy (SMA 5 > SMA 20).",
+      "sell": "Krótkoterminowy trend spadkowy (SMA 5 < SMA 20)."
+    }
+  },
+  "adx": {
+    "name": "ADX (Average Directional Index)",
+    "description": "Mierzy siłę trendu, bez względu na kierunek.",
+    "signals": {
+      "strong": "Trend (rosnący lub spadający) ma dużą siłę (ADX > 25).",
+      "weak": "Trend jest słaby lub rynek boczny (ADX ≤ 25)."
+    }
+  },
+  "example": {
+    "symbol": "BTC/USDT",
+    "score": 2,
+    "rsi": "neutral",
+    "macd": "buy",
+    "sma": "buy",
+    "adx": "weak",
+    "interpretation": "MACD i SMA sugerują początek trendu wzrostowego, ale ADX wskazuje na słabość trendu. RSI nie pokazuje jeszcze wyraźnego sygnału. Sytuacja wymaga obserwacji – możliwe rozpoczęcie ruchu w górę."
+  }
+}

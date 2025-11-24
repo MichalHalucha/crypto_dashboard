@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+
+ccxt
+pandas
+numpy
+pytz
+ta
+
+requests
+feedparser
+pytrends
